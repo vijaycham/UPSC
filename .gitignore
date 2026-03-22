@@ -1,0 +1,8 @@
+*.pdf
+*.txt
+*.py
+.obsidian/
+brain/
+*.log
+node_modules/
+.DS_Store
