@@ -1,6 +1,5 @@
 ---
 tags: [upsc_pyq, international_relations, current_affairs, flashcards]
-source: "31 Years UPSC PYQ (1994-2025)"
 total_questions: 262
 answered: 248
 ---

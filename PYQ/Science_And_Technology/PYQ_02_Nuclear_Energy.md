@@ -1,6 +1,5 @@
 ---
 tags: [upsc_pyq, science_technology, flashcards]
-source: "31 Years UPSC PYQ (1994-2025)"
 total_questions: 11
 answered: 11
 ---

@@ -3,7 +3,6 @@ tags: [upsc_pyq, master_index]
 ---
 
 # 🎯 UPSC PYQ Vault — Master Index
-> Source: 31 Years UPSC PYQ (1994-2025) | 1994–2025 | 3400+ Questions
 > All answers are **collapsible** — test yourself before revealing!
 
 ---

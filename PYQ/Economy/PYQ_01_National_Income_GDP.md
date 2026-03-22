@@ -1,6 +1,5 @@
 ---
 tags: [upsc_pyq, economy, flashcards]
-source: "31 Years UPSC PYQ (1994-2025)"
 total_questions: 18
 answered: 18
 ---

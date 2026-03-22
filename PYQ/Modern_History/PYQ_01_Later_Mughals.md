@@ -1,6 +1,5 @@
 ---
 tags: [upsc_pyq, modern_history, flashcards]
-source: "31 Years UPSC PYQ (1994-2025)"
 total_questions: 3
 answered: 1
 ---
